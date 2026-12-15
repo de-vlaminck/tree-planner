@@ -8,7 +8,7 @@ An interactive 3D web application enabling residents to create tree planting pla
 
 A live version is available [here](https://de-vlaminck.github.io/tree-planner/?#/).
 
-Search by property address to navigate to the parcel of interest. Use the 'Tree' tool to add trees from the existing templates and visualize along side existing trees and strucutres.
+To use the application, search by property address to navigate to the parcel of interest. Use the 'Tree' tool to add trees from the existing templates and visualize along side existing trees and strucutres.
 
 ## Disclaimer
 
