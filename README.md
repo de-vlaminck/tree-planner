@@ -2,7 +2,7 @@
 
 An interactive 3D web application enabling residents to create tree planting plans for their property, using the [ArcGIS API for JavaScript](https://developers.arcgis.com/javascript/). This was adapted from the ESRI demo tool for [Participatory Planning](https://github.com/Esri/participatory-planning). The tool primarily uses Minnesota 2nd Generation Lidar data from the [USGS 3DEP mission](https://pointcloud.org/datasets/MN_CentralMissRiver_4_B22/), along with property parcel data accessed from the [Hennepin County GIS portal](https://gis-hennepin.hub.arcgis.com/).
 
-[![screenshot](./screenshot.png)](https://de-vlaminck.github.io/tree-planner/?#/)
+[![screenshot](screenshot.png)](https://de-vlaminck.github.io/tree-planner/?#/)
 
 ## Instructions
 
